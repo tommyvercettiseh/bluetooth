@@ -10,5 +10,11 @@
   "project_type": "windows-desktop",
   "requires_admin": true,
   "entrypoint": "app/bluetooth_reset.py",
-  "logs": "logs/bluetooth-reset.log"
+  "logs": "logs/bluetooth-reset.log",
+  "schema_version": 1,
+  "runtime": {
+    "start_command": "Start Bluetooth Reset.bat",
+    "port": 0
+  },
+  "deployment": {}
 }
